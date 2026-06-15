@@ -41,7 +41,7 @@ expiry-detector/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/expiry-detector.git
+git clone https://github.com/Gopesh277/automated-expiry-date-detection-system
 cd expiry-detector
 ```
 
